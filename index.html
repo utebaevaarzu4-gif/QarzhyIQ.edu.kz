@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="kk" data-title-i18n="brand.title">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QarzhyIQ</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-cartoon">
+<header class="topbar">
+  <div class="container">
+    <div class="brand">
+      <img src="assets/logo.svg" class="logo" alt="QarzhyIQ">
+      <div>
+        <h1 data-i18n="brand.title">QarzhyIQ</h1>
+        <p class="tagline" data-i18n="brand.tagline">Do tasks — Earn money</p>
+      </div>
+    </div>
+    <div class="controls">
+      <label for="themeSelect">Theme</label>
+      <select id="themeSelect">
+        <option value="theme-cartoon">Cartoon Kids</option>
+        <option value="theme-neon">Neon Gradient</option>
+        <option value="theme-minimal">Minimal</option>
+        <option value="theme-3d">3D Soft</option>
+        <option value="theme-gamified">Gamified</option>
+      </select>
+
+      <label for="langSelect">Lang</label>
+      <select id="langSelect">
+        <option value="kz">Қаз</option>
+        <option value="en">EN</option>
+        <option value="ru">RU</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero card">
+    <div class="hero-left">
+      <h2 data-i18n="hero.title">Тапсырмаларды орында — ақша тап</h2>
+      <p class="muted" data-i18n="hero.lead">Үй тапсырмасы, үй шаруасы және оқу — барлығы платформадағы ақшаның көзі.</p>
+      <div class="cta-row">
+        <button class="btn primary" id="startMission" data-i18n="hero.cta">Миссияны бастау</button>
+        <button class="btn" id="openGames" data-i18n="games.title">Ойындар</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="points card small">
+        <div class="points-top">
+          <img src="assets/coin.svg" class="coin-small" alt="coin">
+          <div>
+            <div class="label" data-i18n="points.label">Баланс</div>
+            <div id="bal" class="points-amount">120 ₸</div>
+          </div>
+        </div>
+        <div class="progress">
+          <div class="progress-label" id="progressLabel" data-i18n="progress.left">Келесі деңгейге: 380 ₸</div>
+          <div class="progress-bar"><div id="progressFill" style="width:24%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features card">
+    <h3 data-i18n="features.title">Негізгі мүмкіндіктер</h3>
+    <div class="feature-grid">
+      <div class="feature">
+        <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg>
+        <h4 data-i18n="features.tasks.title">Күнделікті тапсырмалар</h4>
+        <p class="muted" data-i18n="features.tasks.lead">Үй тапсырмасы бітсе — + ұпай.</p>
+      </div>
+      <div class="feature">
+        <svg class="icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16"/></svg>
+        <h4 data-i18n="features.games.title">Ойындар</h4>
+        <p class="muted" data-i18n="features.games.lead">Ойын арқылы қаржылық түсінік.</p>
+      </div>
+      <div class="feature">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M4 12h16"/></svg>
+        <h4 data-i18n="features.shop.title">Дүкен</h4>
+        <p class="muted" data-i18n="features.shop.lead">Ұпайды дүкенде жұмса.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- AI Helper widget (mascot + robot modes) -->
+<div id="aiHelper" class="ai-widget theme-cartoon" aria-hidden="false">
+  <div id="aiToggle" class="ai-toggle" title="QarzhyIQ көмекші">💬</div>
+  <div id="aiPanel" class="ai-panel" style="display:none">
+    <div class="ai-header">
+      <div class="ai-avatar" id="aiAvatar">
+        <img src="assets/mascot.svg" alt="mascot" id="mascotImg">
+        <img src="assets/robot.svg" alt="robot" id="robotImg" style="display:none">
+      </div>
+      <div class="ai-title"><strong>QarzhyIQ</strong><div class="ai-sub" id="aiSub">Көмекші</div></div>
+      <button id="aiClose" class="ai-close">✕</button>
+    </div>
+    <div class="ai-body" id="aiBody">
+      <div class="ai-messages" id="aiMessages"></div>
+      <div class="ai-input-row">
+        <input id="aiInput" placeholder="Сұрақ қойыңыз..." />
+        <button id="aiSend" class="btn small">Жіберу</button>
+      </div>
+      <div class="ai-mode-row">
+        <label><input type="radio" name="aiMode" value="mascot" checked> Mascot</label>
+        <label><input type="radio" name="aiMode" value="robot"> Robot</label>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="i18n.js"></script>
+<script src="themes.js"></script>
+<script src="app.js"></script>
+<script src="ai-helper.js"></script>
+</body>
+</html>
